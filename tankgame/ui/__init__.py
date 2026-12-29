@@ -1,0 +1,4 @@
+'''导出'''
+from .endinterface import GameEndIterface
+from .startinterface import GameStartInterface
+from .switchinterface import SwitchLevelIterface
